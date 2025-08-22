@@ -46,8 +46,7 @@ export default function Home() {
             {!success ? (
               <>
                 <p className={styles.information}>
-                  Chegirmali xonadon sohibi bo‘lish uchun ma’lumotlaringizni
-                  qoldiring!
+                  Chegirmali xonadon xarid qilish uchun ro‘yxatdan o‘ting.
                 </p>
                 <div className={styles.form}>
                   <div className={styles.inputs}>
